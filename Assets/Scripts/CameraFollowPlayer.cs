@@ -47,7 +47,7 @@ public class CameraFollowPlayer : MonoBehaviour
         // xRotation -= mouseY;
         // xRotation = Mathf.Clamp(xRotation, -80, 80);
         
-        Debug.Log(control.playerCanLook);
+        // Debug.Log(control.playerCanLook);
         axisController.enabled = control.playerCanLook;
         
         

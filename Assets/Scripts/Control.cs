@@ -5,6 +5,8 @@ using UnityEngine.InputSystem;
 [DefaultExecutionOrder(-100)]
 public class Control : MonoBehaviour
 {
+    public QuitGame quitGame;
+    
     public bool playerCanMove = true;
     public bool playerCanLook = true;
 
@@ -18,6 +20,7 @@ public class Control : MonoBehaviour
 
     private void Start()
     {
+        playerCanMove = true;
         playerCanLook = true;
     }
 
@@ -31,6 +34,37 @@ public class Control : MonoBehaviour
         }
         
     }
+
+    public void Pause()
+    {
+        gamePaused = true;
+        Time.timeScale = 0;
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+        playerCanMove = false;
+        playerCanLook = false;
+    }
     
+    public void Resume()
+    {
+        gamePaused = false;
+        Time.timeScale = 1;
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+        playerCanMove = true;
+        playerCanLook = true;
+    }
+    
+    public void LockPlayer()
+    {
+        playerCanMove = false;
+        playerCanLook = false;
+    }
+    
+    public void UnlockPlayer()
+    {
+        playerCanMove = true;
+        playerCanLook = true;
+    }
     
 }

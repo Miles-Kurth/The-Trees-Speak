@@ -200,7 +200,8 @@ public class PlayerMovement : MonoBehaviour
         // Adjust 'decelerationSpeed' to control how long it takes to stop (e.g., try 15f to 25f)
         float decelerationSpeed = 30f; 
         Vector3 horizontalNew = Vector3.MoveTowards(horizontalVelocity, horizontalTarget, decelerationSpeed * Time.fixedDeltaTime);
-        rb.linearVelocity = new Vector3(horizontalNew.x, rb.linearVelocity.y, horizontalNew.z);
+        if (control.playerCanMove) rb.linearVelocity = new Vector3(horizontalNew.x, rb.linearVelocity.y, horizontalNew.z);
+        
         
     }
 
@@ -239,8 +240,9 @@ public class PlayerMovement : MonoBehaviour
 
     void PlayerDrown()
     {
-        transform.position = playerDrownRespawnPoint;
-        transform.rotation = playerDrownRespawnRotation;
+        control.LockPlayer();
+        StartCoroutine(WaitSecondsAndHazardRespawn(2f));
+        
         //TODO: Deal damage to player when drowning
     }
 
@@ -254,6 +256,12 @@ public class PlayerMovement : MonoBehaviour
         }
     }
     
-    
+    IEnumerator WaitSecondsAndHazardRespawn(float seconds)
+    {
+        yield return new WaitForSeconds(seconds);
+        transform.position = playerDrownRespawnPoint;
+        transform.rotation = playerDrownRespawnRotation;
+        control.UnlockPlayer();
+    }
     
 }

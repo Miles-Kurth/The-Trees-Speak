@@ -6717,6 +6717,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fc55f03df5d5f4e3385f4f7289d89e8a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  control: {fileID: 2013657985}
   Inv: {fileID: 1724240414}
   Heart1: {fileID: 2035457845}
   Heart2: {fileID: 1929434912}
@@ -8991,6 +8992,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 80bd6975f0482408880e0c29262f3d6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  quitGame: {fileID: 2013657983}
   playerCanMove: 1
   playerCanLook: 0
   cursorCanMove: 1

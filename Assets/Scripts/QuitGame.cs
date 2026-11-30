@@ -37,8 +37,7 @@ public class QuitGame : MonoBehaviour
         // Debug.Log(Inventory.enabled);
         bool escPressed = control.escPressed;
 
-
-
+        
         IEnumerator WaitUntilEscReleased()
         {
             yield return new WaitUntil(() => Keyboard.current.escapeKey.wasReleasedThisFrame);
@@ -52,12 +51,16 @@ public class QuitGame : MonoBehaviour
             Cursor.lockState = CursorLockMode.Locked;
             Cursor.visible = false;
             waitEsc = true;
+            control.Resume();
             StartCoroutine(WaitUntilEscReleased());
         }
         
+        
         //Open pause screen
-        if (escPressed && !inventory.enabled && !waitEsc)
+        if (escPressed && !inventory.enabled && !control.gamePaused && !waitEsc)
         {
+            // if (!resumeButton.enabled)
+            // {
             Debug.Log("Open pause screen");
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
@@ -68,19 +71,36 @@ public class QuitGame : MonoBehaviour
             quitButton.image.enabled = true;
             QuitText.enabled = true;
             waitEsc = true;
+            control.Pause();
             StartCoroutine(WaitUntilEscReleased());
+            // }
+            
         }
         
         //Close pause screen
-        if (escPressed && resumeButton.enabled && !waitEsc)
+        if (escPressed && resumeButton.enabled && control.gamePaused && !waitEsc)
         {
             Resume();
             waitEsc = true;
+            control.Resume();
             StartCoroutine(WaitUntilEscReleased());
         }
+        
+        
+    }
 
-        
-        
+    void LateUpdate()
+    {
+        if (control.gamePaused || inventory.enabled)
+        {
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+        }
+        else
+        {
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+        }
     }
 
     public void End()
