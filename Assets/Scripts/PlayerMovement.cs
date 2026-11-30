@@ -95,7 +95,7 @@ public class PlayerMovement : MonoBehaviour
 
         if (stamNum == 0 && isFloating)
         {
-            PlayerDrown();
+            if(!control.playerLocked) PlayerDrown();
         }
     }
 
@@ -106,6 +106,8 @@ public class PlayerMovement : MonoBehaviour
     
     void Update()
     {
+        if (Keyboard.current.oKey.wasPressedThisFrame) stamNum = 10;
+        if (Keyboard.current.pKey.wasPressedThisFrame) stamNum = 400;
         CalculateMovementDirection();
         PlayerCheckGroundState();
     }
@@ -114,7 +116,7 @@ public class PlayerMovement : MonoBehaviour
     {
         MovePlayer();
         RotatePlayer();
-        SetPlayerHazardRespawnLocation();
+        if(!control.playerLocked && !buoyancy.touchingWater && isGrounded) SetPlayerHazardRespawnLocation();
     }
 
     void CalculateMovementDirection()
@@ -240,7 +242,7 @@ public class PlayerMovement : MonoBehaviour
 
     void PlayerDrown()
     {
-        control.LockPlayer();
+        Debug.Log("Starting Drown");
         StartCoroutine(WaitSecondsAndHazardRespawn(2f));
         
         //TODO: Deal damage to player when drowning
@@ -248,9 +250,10 @@ public class PlayerMovement : MonoBehaviour
 
     void SetPlayerHazardRespawnLocation()
     {
-        // Debug.Log(buoyancy.touchingWater);
+        
         if (!buoyancy.touchingWater)
         {
+            Debug.Log("Setting respawn location");
             playerDrownRespawnPoint = transform.position + new Vector3(0,0.5f,0);
             playerDrownRespawnRotation = transform.rotation;
         }
@@ -258,9 +261,13 @@ public class PlayerMovement : MonoBehaviour
     
     IEnumerator WaitSecondsAndHazardRespawn(float seconds)
     {
+        control.LockPlayer();
+        control.playerCanFloat = false;
         yield return new WaitForSeconds(seconds);
+        Debug.Log("Respawning");
         transform.position = playerDrownRespawnPoint;
         transform.rotation = playerDrownRespawnRotation;
+        control.playerCanFloat = true;
         control.UnlockPlayer();
     }
     
