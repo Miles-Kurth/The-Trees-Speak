@@ -7,8 +7,10 @@ public class Control : MonoBehaviour
 {
     public QuitGame quitGame;
     
+    public bool playerLocked = false;
     public bool playerCanMove = true;
     public bool playerCanLook = true;
+    public bool playerCanFloat = true;
 
     public bool cursorCanMove = true;
 
@@ -38,33 +40,34 @@ public class Control : MonoBehaviour
     public void Pause()
     {
         gamePaused = true;
+        LockPlayer();
         Time.timeScale = 0;
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
-        playerCanMove = false;
-        playerCanLook = false;
     }
     
     public void Resume()
     {
         gamePaused = false;
+        UnlockPlayer();
         Time.timeScale = 1;
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
-        playerCanMove = true;
-        playerCanLook = true;
     }
     
     public void LockPlayer()
     {
+        playerLocked = true;
         playerCanMove = false;
         playerCanLook = false;
     }
     
     public void UnlockPlayer()
     {
+        playerLocked = false;
         playerCanMove = true;
         playerCanLook = true;
     }
+    
     
 }

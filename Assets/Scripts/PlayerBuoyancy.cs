@@ -3,6 +3,8 @@ using UnityEngine.Rendering.HighDefinition;
 
 public class PlayerBuoyancy : MonoBehaviour
 {
+    public Control control;
+    
     public WaterSurface waterSurface;
     public Rigidbody rb;
     private float floatHeightOffset = 0.5f;
@@ -31,7 +33,7 @@ public class PlayerBuoyancy : MonoBehaviour
             if (depth > 0)
             {
                 // Debug.Log("depth="+depth);
-                rb.AddForce(Vector3.up * (depth * buoyancyStrength), ForceMode.Acceleration);
+                if(control.playerCanFloat) rb.AddForce(Vector3.up * (depth * buoyancyStrength), ForceMode.Acceleration);
                 rb.linearDamping = waterDrag;
                 // Debug.Log("Adding buoyancy force");
                 inWater = true;

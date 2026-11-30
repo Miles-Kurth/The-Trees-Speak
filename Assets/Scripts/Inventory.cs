@@ -258,6 +258,7 @@ public class Inventory : MonoBehaviour
             {
                 if (Resume.image.enabled == false)
                 {
+                    control.Resume();
                     Cursor.lockState = CursorLockMode.Locked;
                     Cursor.visible = false;
                 }
