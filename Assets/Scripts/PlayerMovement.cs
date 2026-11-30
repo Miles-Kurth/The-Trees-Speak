@@ -244,8 +244,6 @@ public class PlayerMovement : MonoBehaviour
     {
         Debug.Log("Starting Drown");
         StartCoroutine(WaitSecondsAndHazardRespawn(2f));
-        
-        //TODO: Deal damage to player when drowning
     }
 
     void SetPlayerHazardRespawnLocation()
@@ -267,6 +265,7 @@ public class PlayerMovement : MonoBehaviour
         Debug.Log("Respawning");
         transform.position = playerDrownRespawnPoint;
         transform.rotation = playerDrownRespawnRotation;
+        Heart.heartCount -= 1;
         control.playerCanFloat = true;
         control.UnlockPlayer();
     }
