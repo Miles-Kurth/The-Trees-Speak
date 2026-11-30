@@ -115,6 +115,7 @@ public class QuitGame : MonoBehaviour
     public void Resume()
     {
         Debug.Log("resume called");
+        control.Resume();
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
         resumeButton.image.enabled = false;
