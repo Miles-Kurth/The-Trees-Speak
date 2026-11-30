@@ -5,6 +5,8 @@ using UnityEngine.UI;
 using UnityEngine.InputSystem;
 public class Inventory : MonoBehaviour
 {
+    public Control control;
+    
     public Image Inv;
 
     public Image Heart1;
@@ -179,6 +181,7 @@ public class Inventory : MonoBehaviour
             if (Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame)
             {
                 // Inventory Opens
+                control.Pause();
                 Cursor.lockState = CursorLockMode.None;
                 Cursor.visible = true;
                 Heart1.enabled = false;
