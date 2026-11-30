@@ -6749,6 +6749,7 @@ MonoBehaviour:
   half: {fileID: -3654264655803098685, guid: 8f4c741f9019d4e048c4e26e0b732f2a, type: 3}
   empty: {fileID: 8995154407686431259, guid: f22eec506587d45b3a6ba19c393f5a02, type: 3}
   timer: 0
+  goodTimer: 0
 --- !u!1 &1502079722
 GameObject:
   m_ObjectHideFlags: 0
