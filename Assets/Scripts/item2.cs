@@ -22,6 +22,7 @@ public class Item2 : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        isHeld = false;
         if (Inventory.GInventory1.sprite == Inventory.GHighlight && x == 1 && y == 1)
         {
             isHeld = true;
