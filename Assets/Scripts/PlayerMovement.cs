@@ -242,7 +242,7 @@ public class PlayerMovement : MonoBehaviour
 
     void PlayerDrown()
     {
-        Debug.Log("Starting Drown");
+        // Debug.Log("Starting Drown");
         StartCoroutine(WaitSecondsAndHazardRespawn(2f));
     }
 
@@ -251,7 +251,7 @@ public class PlayerMovement : MonoBehaviour
         
         if (!buoyancy.touchingWater)
         {
-            Debug.Log("Setting respawn location");
+            // Debug.Log("Setting respawn location");
             playerDrownRespawnPoint = transform.position + new Vector3(0,0.5f,0);
             playerDrownRespawnRotation = transform.rotation;
         }

@@ -19,6 +19,7 @@ public class Axe : MonoBehaviour
     public bool axeAnimation = false;
 
     public int axeAngle = 0;
+    public static bool axeInUse = false;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -403,6 +404,7 @@ public class Axe : MonoBehaviour
     {
         if (axeAnimation == true)
         {
+            axeInUse = true;
             if (axeAngle < 30)
             {
                 if (axeAngle >= 15)
@@ -419,6 +421,7 @@ public class Axe : MonoBehaviour
             if (axeAngle >= 30)
             {
                 axeAnimation = false;
+                axeInUse = false;
                 axeAngle = 0;
             }
         }
