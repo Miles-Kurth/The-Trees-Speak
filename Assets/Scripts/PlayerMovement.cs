@@ -133,7 +133,7 @@ public class PlayerMovement : MonoBehaviour
         moveDirection = (camForward * inputVector.y) + (camRight * inputVector.x);
     }
 
-    public void PlayerCheckGroundState()
+    private void PlayerCheckGroundState()
     {
         wasGroundedLastFrame = isGrounded;
         canJump = isGrounded;
@@ -175,7 +175,7 @@ public class PlayerMovement : MonoBehaviour
         else
         {
             currentSpeed = walkSpeed;
-            if (stamNum < 400 && !isFloating) IncreaseStamina(1);
+            if (stamNum < 400 && !isFloating && isGrounded) IncreaseStamina(1);
             sprintRechargeFactor += 0.02f;
             sprintDrainFactor -= 2f;
         }
@@ -214,6 +214,7 @@ public class PlayerMovement : MonoBehaviour
             Quaternion targetRotation = Quaternion.LookRotation(moveDirection);
             rb.rotation = Quaternion.Slerp(rb.rotation, targetRotation, rotationSpeed * Time.fixedDeltaTime);
         }
+        rb.rotation = Quaternion.Euler(0f, rb.rotation.eulerAngles.y, 0f);
     }
 
     private void IncreaseStamina(float multiplier)

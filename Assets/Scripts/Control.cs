@@ -31,6 +31,8 @@ public class Control : MonoBehaviour
     {
         if (Keyboard.current != null)
         {
+            if (Keyboard.current.numpad9Key.wasPressedThisFrame) UnityEditor.EditorApplication.isPlaying = false;
+            
             if (Keyboard.current.escapeKey.wasPressedThisFrame) escPressed = true;
             else escPressed = false;
         }
