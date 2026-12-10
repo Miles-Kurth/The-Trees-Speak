@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Tree : MonoBehaviour
+public class TreeScript : MonoBehaviour
 {
     public GameObject axeObject;
     public GameObject treeObject;
@@ -49,7 +49,6 @@ public class Tree : MonoBehaviour
     {
         if (collision.gameObject == axeObject)
         {
-            Debug.Log("tree hit");
             if (Axe.axeInUse && canTakeDamage)
             {
                 health -= 1;
