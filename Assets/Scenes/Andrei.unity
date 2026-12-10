@@ -2531,6 +2531,12 @@ MonoBehaviour:
   axeObject: {fileID: 1434429718}
   treeObject: {fileID: 414994345}
   woodObject: {fileID: 2101433817}
+  woodClone1: {fileID: 0}
+  woodClone2: {fileID: 0}
+  woodClone3: {fileID: 0}
+  woodClone4: {fileID: 0}
+  woodClone5: {fileID: 0}
+  woodClone6: {fileID: 0}
   health: 5
   canTakeDamage: 1
 --- !u!65 &414994350
