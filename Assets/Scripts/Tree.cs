@@ -5,26 +5,24 @@ public class Tree : MonoBehaviour
     public GameObject axeObject;
     public GameObject treeObject;
     public GameObject woodObject;
-    public static GameObject wood;
-    public static GameObject woodClone1 = Instantiate(wood);
-    public static GameObject woodClone2 = Instantiate(wood);
-    public static GameObject woodClone3 = Instantiate(wood);
-    public static GameObject woodClone4 = Instantiate(wood);
-    public static GameObject woodClone5 = Instantiate(wood);
-    public static GameObject woodClone6 = Instantiate(wood);
+    public GameObject woodClone1;
+    public GameObject woodClone2;
+    public GameObject woodClone3;
+    public GameObject woodClone4;
+    public GameObject woodClone5;
+    public GameObject woodClone6;
 
     public int health = 5;
     public bool canTakeDamage = true;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        wood = woodObject;
-        woodClone1.transform.position = new Vector3(10000, 0, 0);
-        woodClone2.transform.position = new Vector3(10000, 0, 0);
-        woodClone3.transform.position = new Vector3(10000, 0, 0);
-        woodClone4.transform.position = new Vector3(10000, 0, 0);
-        woodClone5.transform.position = new Vector3(10000, 0, 0);
-        woodClone6.transform.position = new Vector3(10000, 0, 0);
+        woodClone1 = Instantiate(woodObject);
+        woodClone2 = Instantiate(woodObject);
+        woodClone3 = Instantiate(woodObject);
+        woodClone4 = Instantiate(woodObject);
+        woodClone5 = Instantiate(woodObject);
+        woodClone6 = Instantiate(woodObject);
     }
 
     // Update is called once per frame
