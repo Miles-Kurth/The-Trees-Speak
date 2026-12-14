@@ -3009,6 +3009,7 @@ GameObject:
   - component: {fileID: 582607832}
   - component: {fileID: 582607831}
   - component: {fileID: 582607830}
+  - component: {fileID: 582607833}
   m_Layer: 5
   m_Name: Inventory11
   m_TagString: Untagged
@@ -3073,6 +3074,18 @@ RectTransform:
   m_AnchoredPosition: {x: -180, y: -105}
   m_SizeDelta: {x: 40, y: 40}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &582607833
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 582607829}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fcd71ccf50af4af7a2ed9c04dd0ea2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &582793602
 GameObject:
   m_ObjectHideFlags: 0
@@ -7186,6 +7199,10 @@ PrefabInstance:
       value: SM_Tree_Liden_01
       objectReference: {fileID: 0}
     - target: {fileID: 6995874141526342318, guid: 32480004582a73442a311f4971ab8bfa, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6995874141526342318, guid: 32480004582a73442a311f4971ab8bfa, type: 3}
       propertyPath: m_LODs.Array.data[1].renderers.Array.data[0].renderer
       value: 
       objectReference: {fileID: 0}
@@ -9667,6 +9684,7 @@ MonoBehaviour:
   axeObject: {fileID: 157920687}
   axeAnimation: 0
   axeAngle: 0
+  original: 0
 --- !u!114 &2049098155
 MonoBehaviour:
   m_ObjectHideFlags: 0
