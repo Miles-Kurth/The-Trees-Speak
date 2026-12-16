@@ -5,6 +5,7 @@ public class DevUI : MonoBehaviour
 {
     public Image DevMenu;
     public Button AppleButton;
+    public Button WoodButton;
     public Image Wood;
 
     public Image Inv;
@@ -20,6 +21,7 @@ public class DevUI : MonoBehaviour
         if (Inv.enabled)
         {
             AppleButton.image.enabled = true;
+            WoodButton.image.enabled = true;
         }
     }
 

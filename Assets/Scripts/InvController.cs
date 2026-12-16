@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class InvController : MonoBehaviour
 {
-    public static bool inventory1 = true;
+    public static bool inventory1;
     public static bool inventory2;
     public static bool inventory3;
     public static bool inventory4;
@@ -42,6 +42,8 @@ public class InvController : MonoBehaviour
     public static bool inventory38;
     public static bool inventory39;
     public static bool inventory40;
+
+    public static bool holding;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

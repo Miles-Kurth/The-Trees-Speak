@@ -21,6 +21,7 @@ public class Axe : MonoBehaviour
     public int axeAngle = 0;
     public static bool axeInUse = false;
     public bool original = false;
+    public bool justHeld = false;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -160,7 +161,170 @@ public class Axe : MonoBehaviour
                 {
                     y = 4;
                 }
-
+                if (x == 1 && y == 1 && InvController.inventory1 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 2 && y == 1 && InvController.inventory2 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 3 && y == 1 && InvController.inventory3  && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 4 && y == 1 && InvController.inventory4   && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 5 && y == 1 && InvController.inventory5   && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 6 && y == 1 && InvController.inventory6    && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 7 && y == 1 && InvController.inventory7    && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 8 && y == 1 && InvController.inventory8     && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 9 && y == 1 && InvController.inventory9      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 10 && y == 1 && InvController.inventory10      && !original)
+                {
+                    x = 1;
+                    y += 1;
+                }
+                else if (x == 1 && y == 2 && InvController.inventory11   && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 2 && y == 2 && InvController.inventory12    && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 3 && y == 2 && InvController.inventory13    && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 4 && y == 2 && InvController.inventory14    && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 5 && y == 2 && InvController.inventory15     && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 6 && y == 2 && InvController.inventory16      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 7 && y == 2 && InvController.inventory17      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 8 && y == 2 && InvController.inventory18      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 9 && y == 2 && InvController.inventory19      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 10 && y == 2 && InvController.inventory20      && !original)
+                {
+                    x = 1;
+                    y += 1;
+                }
+                else if (x == 1 && y == 3 && InvController.inventory21 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 2 && y == 3 && InvController.inventory22  && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 3 && y == 3 && InvController.inventory23   && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 4 && y == 3 && InvController.inventory24    && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 5 && y == 3 && InvController.inventory25    && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 6 && y == 3 && InvController.inventory26      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 7 && y == 3 && InvController.inventory27      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 8 && y == 3 && InvController.inventory28      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 9 && y == 3 && InvController.inventory29       && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 10 && y == 3 && InvController.inventory30        && !original)
+                {
+                    x = 1;
+                    y += 1;
+                }
+                else if (x == 1 && y == 4 && InvController.inventory31 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 2 && y == 4 && InvController.inventory32 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 3 && y == 4 && InvController.inventory33 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 4 && y == 4 && InvController.inventory34 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 5 && y == 4 && InvController.inventory35 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 6 && y == 4 && InvController.inventory36 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 7 && y == 4 && InvController.inventory37 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 8 && y == 4 && InvController.inventory38 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 9 && y == 4 && InvController.inventory39 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 10 && y == 4 && InvController.inventory40 && !original)
+                {
+                    x = 1;
+                    y = 1;
+                }
                 if (x == 1 && y == 1 && !InvController.inventory1)
                 {
                     original = true;
@@ -403,171 +567,6 @@ public class Axe : MonoBehaviour
                     InvController.inventory40 = true;
                     axeRect.anchoredPosition = new Vector2(180, -25);
                 }
-
-                if (x == 1 && y == 1 && InvController.inventory1 && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 2 && y == 1 && InvController.inventory2 && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 3 && y == 1 && InvController.inventory3  && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 4 && y == 1 && InvController.inventory4   && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 5 && y == 1 && InvController.inventory5   && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 6 && y == 1 && InvController.inventory6    && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 7 && y == 1 && InvController.inventory7    && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 8 && y == 1 && InvController.inventory8     && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 9 && y == 1 && InvController.inventory9      && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 10 && y == 1 && InvController.inventory10      && !original)
-                {
-                    x = 1;
-                    y += 1;
-                }
-                else if (x == 1 && y == 2 && InvController.inventory11   && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 2 && y == 2 && InvController.inventory12    && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 3 && y == 2 && InvController.inventory13    && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 4 && y == 2 && InvController.inventory14    && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 5 && y == 2 && InvController.inventory15     && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 6 && y == 2 && InvController.inventory16      && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 7 && y == 2 && InvController.inventory17      && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 8 && y == 2 && InvController.inventory18      && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 9 && y == 2 && InvController.inventory19      && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 10 && y == 2 && InvController.inventory20      && !original)
-                {
-                    x = 1;
-                    y += 1;
-                }
-                else if (x == 1 && y == 3 && InvController.inventory21 && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 2 && y == 3 && InvController.inventory22  && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 3 && y == 3 && InvController.inventory23   && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 4 && y == 3 && InvController.inventory24    && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 5 && y == 3 && InvController.inventory25    && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 6 && y == 3 && InvController.inventory26      && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 7 && y == 3 && InvController.inventory27      && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 8 && y == 3 && InvController.inventory28      && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 9 && y == 3 && InvController.inventory29       && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 10 && y == 3 && InvController.inventory30        && !original)
-                {
-                    x = 1;
-                    y += 1;
-                }
-                else if (x == 1 && y == 4 && InvController.inventory31 && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 2 && y == 4 && InvController.inventory32 && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 3 && y == 4 && InvController.inventory33 && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 4 && y == 4 && InvController.inventory34 && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 5 && y == 4 && InvController.inventory35 && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 6 && y == 4 && InvController.inventory36 && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 7 && y == 4 && InvController.inventory37 && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 8 && y == 4 && InvController.inventory38 && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 9 && y == 4 && InvController.inventory39 && !original)
-                {
-                    x += 1;
-                }
-                else if (x == 10 && y == 4 && InvController.inventory40 && !original)
-                {
-                    x = 1;
-                    y = 1;
-                }
             }
             else if (axeRect.anchoredPosition.y > -14)
             {
@@ -672,10 +671,10 @@ public class Axe : MonoBehaviour
 
     public void AxeFollowMouse()
     {
-        if (startTrack == false)
+        if (startTrack == false && !InvController.holding)
         {
-            Debug.Log(x);
-            Debug.Log(y);
+            justHeld = true;
+            InvController.holding = true;
             startTrack = true;
             if (x == 1 && y == 1)
             {
@@ -842,6 +841,11 @@ public class Axe : MonoBehaviour
         else
         {
             startTrack = false;
+            if (justHeld)
+            {
+                InvController.holding = false;
+                justHeld = false;
+            }
         }
     }
 }

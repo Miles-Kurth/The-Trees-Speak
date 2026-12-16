@@ -13,6 +13,8 @@ public class Item2 : MonoBehaviour
 
     public static int x = 0;
     private int y = 0;
+    public bool original = false;
+    public bool justHeld = false;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -149,207 +151,410 @@ public class Item2 : MonoBehaviour
                 {
                     y = 4;
                 }
-
+                if (x == 1 && y == 1 && InvController.inventory1 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 2 && y == 1 && InvController.inventory2 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 3 && y == 1 && InvController.inventory3  && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 4 && y == 1 && InvController.inventory4   && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 5 && y == 1 && InvController.inventory5   && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 6 && y == 1 && InvController.inventory6    && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 7 && y == 1 && InvController.inventory7    && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 8 && y == 1 && InvController.inventory8     && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 9 && y == 1 && InvController.inventory9      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 10 && y == 1 && InvController.inventory10      && !original)
+                {
+                    x = 1;
+                    y += 1;
+                }
+                else if (x == 1 && y == 2 && InvController.inventory11   && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 2 && y == 2 && InvController.inventory12    && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 3 && y == 2 && InvController.inventory13    && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 4 && y == 2 && InvController.inventory14    && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 5 && y == 2 && InvController.inventory15     && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 6 && y == 2 && InvController.inventory16      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 7 && y == 2 && InvController.inventory17      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 8 && y == 2 && InvController.inventory18      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 9 && y == 2 && InvController.inventory19      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 10 && y == 2 && InvController.inventory20      && !original)
+                {
+                    x = 1;
+                    y += 1;
+                }
+                else if (x == 1 && y == 3 && InvController.inventory21 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 2 && y == 3 && InvController.inventory22  && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 3 && y == 3 && InvController.inventory23   && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 4 && y == 3 && InvController.inventory24    && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 5 && y == 3 && InvController.inventory25    && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 6 && y == 3 && InvController.inventory26      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 7 && y == 3 && InvController.inventory27      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 8 && y == 3 && InvController.inventory28      && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 9 && y == 3 && InvController.inventory29       && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 10 && y == 3 && InvController.inventory30        && !original)
+                {
+                    x = 1;
+                    y += 1;
+                }
+                else if (x == 1 && y == 4 && InvController.inventory31 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 2 && y == 4 && InvController.inventory32 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 3 && y == 4 && InvController.inventory33 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 4 && y == 4 && InvController.inventory34 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 5 && y == 4 && InvController.inventory35 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 6 && y == 4 && InvController.inventory36 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 7 && y == 4 && InvController.inventory37 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 8 && y == 4 && InvController.inventory38 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 9 && y == 4 && InvController.inventory39 && !original)
+                {
+                    x += 1;
+                }
+                else if (x == 10 && y == 4 && InvController.inventory40 && !original)
+                {
+                    x = 1;
+                    y = 1;
+                }
                 if (x == 1 && y == 1 && !InvController.inventory1)
                 {
+                    original = true;
                     InvController.inventory1 = true;
                     AppleRect.anchoredPosition = new Vector2(-180, -145);
                 }
                 else if (x == 2 && y == 1 && !InvController.inventory2)
                 {
+                    original = true;
                     InvController.inventory2 = true;
                     AppleRect.anchoredPosition = new Vector2(-140, -145);
                 }
                 else if (x == 3 && y == 1  && !InvController.inventory3)
                 {
+                    original = true;
                     InvController.inventory3 = true;
                     AppleRect.anchoredPosition = new Vector2(-100, -145);
                 }
                 else if (x == 4 && y == 1  && !InvController.inventory4)
                 {
+                    original = true;
                     InvController.inventory4 = true;
                     AppleRect.anchoredPosition = new Vector2(-60, -145);
                 }
                 else if (x == 5 && y == 1   && !InvController.inventory5)
                 {
+                    original = true;
                     InvController.inventory5 = true;
                     AppleRect.anchoredPosition = new Vector2(-20, -145);
                 }
                 else if (x == 6 && y == 1    && !InvController.inventory6)
                 {
+                    original = true;
                     InvController.inventory6 = true;
                     AppleRect.anchoredPosition = new Vector2(20, -145);
                 }
                 else if (x == 7 && y == 1    && !InvController.inventory7)
                 {
+                    original = true;
                     InvController.inventory7 = true;
                     AppleRect.anchoredPosition = new Vector2(60, -145);
                 }
                 else if (x == 8 && y == 1     && !InvController.inventory8)
                 {
+                    original = true;
                     InvController.inventory8 = true;
                     AppleRect.anchoredPosition = new Vector2(100, -145);
                 }
                 else if (x == 9 && y == 1      && !InvController.inventory9)
                 {
+                    original = true;
                     InvController.inventory9 = true;
                     AppleRect.anchoredPosition = new Vector2(140, -145);
                 }
                 else if (x == 10 && y == 1    && !InvController.inventory10)
                 {
+                    original = true;
                     InvController.inventory10 = true;
                     AppleRect.anchoredPosition = new Vector2(180, -145);
                 }
 
                 if (x == 1 && y == 2  && !InvController.inventory11)
                 {
+                    original = true;
                     InvController.inventory11 = true;
                     AppleRect.anchoredPosition = new Vector2(-180, -105);
                 }
                 else if (x == 2 && y == 2   && !InvController.inventory12)
                 {
+                    original = true;
                     InvController.inventory12 = true;
                     AppleRect.anchoredPosition = new Vector2(-140, -105);
                 }
                 else if (x == 3 && y == 2    && !InvController.inventory13)
                 {
+                    original = true;
                     InvController.inventory13 = true;
                     AppleRect.anchoredPosition = new Vector2(-100, -105);
                 }
                 else if (x == 4 && y == 2    && !InvController.inventory14)
                 {
+                    original = true;
                     InvController.inventory14 = true;
                     AppleRect.anchoredPosition = new Vector2(-60, -105);
                 }
                 else if (x == 5 && y == 2     && !InvController.inventory15)
                 {
+                    original = true;
                     InvController.inventory15 = true;
                     AppleRect.anchoredPosition = new Vector2(-20, -105);
                 }
                 else if (x == 6 && y == 2      && !InvController.inventory16)
                 {
+                    original = true;
                     InvController.inventory16 = true;
                     AppleRect.anchoredPosition = new Vector2(20, -105);
                 }
                 else if (x == 7 && y == 2    && !InvController.inventory17)
                 {
+                    original = true;
                     InvController.inventory17 = true;
                     AppleRect.anchoredPosition = new Vector2(60, -105);
                 }
                 else if (x == 8 && y == 2      && !InvController.inventory18)
                 {
+                    original = true;
                     InvController.inventory18 = true;
                     AppleRect.anchoredPosition = new Vector2(100, -105);
                 }
                 else if (x == 9 && y == 2      && !InvController.inventory19)
                 {
+                    original = true;
                     InvController.inventory19 = true;
                     AppleRect.anchoredPosition = new Vector2(140, -105);
                 }
                 else if (x == 10 && y == 2    && !InvController.inventory20)
                 {
+                    original = true;
                     InvController.inventory20 = true;
                     AppleRect.anchoredPosition = new Vector2(180, -105);
                 }
 
                 if (x == 1 && y == 3   && !InvController.inventory21)
                 {
+                    original = true;
                     InvController.inventory21 = true;
                     AppleRect.anchoredPosition = new Vector2(-180, -65);
                 }
                 else if (x == 2 && y == 3    && !InvController.inventory22)
                 {
+                    original = true;
                     InvController.inventory22 = true;
                     AppleRect.anchoredPosition = new Vector2(-140, -65);
                 }
                 else if (x == 3 && y == 3    && !InvController.inventory23)
                 {
+                    original = true;
                     InvController.inventory23 = true;
                     AppleRect.anchoredPosition = new Vector2(-100, -65);
                 }
                 else if (x == 4 && y == 3     && !InvController.inventory24)
                 {
+                    original = true;
                     InvController.inventory24 = true;
                     AppleRect.anchoredPosition = new Vector2(-60, -65);
                 }
                 else if (x == 5 && y == 3     && !InvController.inventory25)
                 {
+                    original = true;
                     InvController.inventory25 = true;
                     AppleRect.anchoredPosition = new Vector2(-20, -65);
                 }
                 else if (x == 6 && y == 3      && !InvController.inventory26)
                 {
+                    original = true;
                     InvController.inventory26 = true;
                     AppleRect.anchoredPosition = new Vector2(20, -65);
                 }
                 else if (x == 7 && y == 3      && !InvController.inventory27)
                 {
+                    original = true;
                     InvController.inventory27 = true;
                     AppleRect.anchoredPosition = new Vector2(60, -65);
                 }
                 else if (x == 8 && y == 3    && !InvController.inventory28)
                 {
+                    original = true;
                     InvController.inventory28 = true;
                     AppleRect.anchoredPosition = new Vector2(100, -65);
                 }
                 else if (x == 9 && y == 3     && !InvController.inventory29)
                 {
+                    original = true;
                     InvController.inventory29 = true;
                     AppleRect.anchoredPosition = new Vector2(140, -65);
                 }
                 else if (x == 10 && y == 3      && !InvController.inventory30)
                 {
+                    original = true;
                     InvController.inventory30 = true;
                     AppleRect.anchoredPosition = new Vector2(180, -65);
                 }
 
                 if (x == 1 && y == 4 && !InvController.inventory31)
                 {
+                    original = true;
                     InvController.inventory31 = true;
                     AppleRect.anchoredPosition = new Vector2(-180, -25);
                 }
                 else if (x == 2 && y == 4 && !InvController.inventory32)
                 {
+                    original = true;
                     InvController.inventory32 = true;
                     AppleRect.anchoredPosition = new Vector2(-140, -25);
                 }
                 else if (x == 3 && y == 4 && !InvController.inventory33)
                 {
+                    original = true;
                     InvController.inventory33 = true;
                     AppleRect.anchoredPosition = new Vector2(-100, -25);
                 }
                 else if (x == 4 && y == 4 && !InvController.inventory34)
                 {
+                    original = true;
                     InvController.inventory34 = true;
                     AppleRect.anchoredPosition = new Vector2(-60, -25);
                 }
                 else if (x == 5 && y == 4 && !InvController.inventory35)
                 {
+                    original = true;
                     InvController.inventory35 = true;
                     AppleRect.anchoredPosition = new Vector2(-20, -25);
                 }
                 else if (x == 6 && y == 4 && !InvController.inventory36)
                 {
+                    original = true;
                     InvController.inventory36 = true;
                     AppleRect.anchoredPosition = new Vector2(20, -25);
                 }
                 else if (x == 7 && y == 4 && !InvController.inventory37)
                 {
+                    original = true;
                     InvController.inventory37 = true;
                     AppleRect.anchoredPosition = new Vector2(60, -25);
                 }
                 else if (x == 8 && y == 4 && !InvController.inventory38)
                 {
+                    original = true;
                     InvController.inventory38 = true;
                     AppleRect.anchoredPosition = new Vector2(100, -25);
                 }
                 else if (x == 9 && y == 4 && !InvController.inventory39)
                 {
+                    original = true;
                     InvController.inventory39 = true;
                     AppleRect.anchoredPosition = new Vector2(140, -25);
                 }
                 else if (x == 10 && y == 4 && !InvController.inventory40)
                 {
+                    original = true;
                     InvController.inventory40 = true;
                     AppleRect.anchoredPosition = new Vector2(180, -25);
                 }
@@ -430,9 +635,21 @@ public class Item2 : MonoBehaviour
 
     public void Apple()
     {
-        if (startTrack == true)
+        if (startTrack == true )
         {
             startTrack = false;
+            if (justHeld)
+            {
+                InvController.holding = false;
+                justHeld = false;
+            }
+        }
+        else if (startTrack == false && !InvController.holding)
+        {
+            justHeld = true;
+            InvController.holding = true;
+            startTrack = true;
+            hasClicked = true;
             if (x == 1 && y == 1)
             {
                 InvController.inventory1 = false;
@@ -593,11 +810,8 @@ public class Item2 : MonoBehaviour
             {
                 InvController.inventory40 = false;
             }
-        }
-        else
-        {
-            startTrack = true;
-            hasClicked = true;
+
+            original = false;
         }
     }
 }

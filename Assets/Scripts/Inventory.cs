@@ -170,7 +170,6 @@ public class Inventory : MonoBehaviour
         Dev.image.enabled = false;
         DevText.enabled = false;
         DevMenu.enabled = false;
-        Wood.enabled = false;
     }
 
     // Update is called once per frame
@@ -331,11 +330,6 @@ public class Inventory : MonoBehaviour
                 Dev.image.enabled = false;
                 DevText.enabled = false;
                 DevMenu.enabled = false;
-                Wood.enabled = false;
-                if (Wood.rectTransform.anchoredPosition.y == -220)
-                {
-                    Wood.enabled = true;
-                }
             }
 
         }            
